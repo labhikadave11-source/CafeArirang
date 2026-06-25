@@ -1,0 +1,411 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+    <style>  
+      *{  
+         margin:0;  
+         padding:0;  
+         box-sizing: border-box;  
+      }  
+      html, body{  
+         width:100%;  
+         overflow-x: hidden;  
+      }  
+        body{  
+            margin:0;  
+            padding: 0;  
+        }  
+        header{  
+            margin: 0;  
+            padding: 0;  
+        }  
+        nav{  
+            margin: 0;  
+            padding: 0;  
+        }  
+     .link{  
+        color:whitesmoke;  
+        font-style: oblique;  
+     }   
+     .link:hover{  
+        color:#D4AF37;  
+        transition:0s;  
+     }  
+     .dishes{  
+        background-color: rgb(31, 13, 13) ;  
+            display:flex;  
+            flex-wrap: wrap;  
+        justify-content: center;  
+        gap:20px;  
+        height:auto;  
+        padding: 30px;  }  
+ .food{  
+     background-color: #1A0A0A;  
+    width: 208px;  
+    height:208px;  
+    position: relative;  
+    margin-left:25px;  
+    margin-right: 25px;  
+    border-radius:0px;  
+    border:4px solid #e4be96;  
+    box-shadow: 0 0 20px rgba(199, 118, 118, 0.5);  
+    padding:0px;  
+    box-sizing: border-box;  
+    gap:30px;  
+    text-align: center;  
+    margin-top: 30px;  
+    margin-left: 60px;  
+    margin-right: 60px;  
+    margin: 20px;  
+ }  
+ .food h4{  
+    text-align: center;  
+    color: whitesmoke;  
+    margin-top:15px;  
+    margin-bottom: 15px;  
+ }  
+ .details{  
+    display:flex;  
+    justify-content: space-between;  
+    align-items: center;  
+ }  
+ .price{  
+    color:rgb(255, 249, 215);  
+    font-weight: bold;  
+    font-size: 22px;  
+ }  
+ .details button{  
+    padding:5px 15px;  
+    cursor:pointer;  
+    margin-left: auto;  
+    font-weight: 900px;  
+    color:rgb(10, 2, 59);  
+    background-color: antiquewhite;  
+ }  
+ .container{  
+    display:flex;  
+    justify-content: center;  
+    gap:50px;  
+    padding-top: 20px;  
+    flex-wrap: wrap;  
+      
+ }  
+ .offer-box{  
+    background-color: rgb(55, 16, 16);  
+     width:1620px;  
+    width: 340px;  
+    height:150px;  
+    position: relative;  
+    margin-left:25px;  
+    margin-right: 6px;  
+    margin-top:0;  
+    border-radius:35px;  
+    border:3.5px solid #D4AF37;  
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);  
+    transition: 0.3s;  
+    text-align: center;  
+    padding:0;  
+ }   
+ .offer-box h2{  
+  margin-bottom: 12px;  
+  margin-top: 0;  
+ }  
+ .offer-box p{  
+  margin-bottom: 15px;  
+  line-height:1.5;  
+
+ }  
+   
+ .button{  
+    color: rgb(139, 69, 19);  
+    margin-top: 6px;  
+    box-shadow: 0 0 30px  rgb(55, 16, 16);  
+    background-color:bisque;  
+    align-self: center;  
+    padding: 8px 18px;  
+    border-radius: 8px;  
+ }  
+ .button:hover{  
+  color:gold;  
+  background-color: rgb(210, 40, 74);  
+ }  
+ .dishes h2{  
+    text-align: center;  
+ }  
+ .food img{  
+    display:block;  
+    width:200px;  
+    height: 200px;  
+    margin-bottom: 20px;  
+      
+ }  
+ .heading{  
+    background-color: rgb(31, 13, 13);  
+    top: 0;   
+    display: block;  
+    margin-top: 30px;  
+    margin-bottom:0 ;  
+    position: relative;   
+    padding: 15px 0;  
+    margin: 0;  
+       color: gold;
+   text-align: center;
+   text-decoration: underline;
+   font-family: sans-serif;
+      font-style: italic;  
+   font-size: 25px;  
+   font-variant: small-caps; 
+     
+     
+      
+ }  
+ .head img{  
+    filter:brightness(140%);  
+     
+ }  
+ .reviews{  
+        background-color: rgb(55, 16, 16);  
+          padding: 40px 10px;  
+          text-align: center;  
+          display: flex;  
+          flex-wrap: wrap;  
+          justify-content: center;  
+          gap:40px;  
+ }  
+ .reviews h2{  
+  width: 100%;  
+   text-align: center;  
+  color:gold;  
+   font-family:sans-serif;  
+   font-style: italic;  
+   font-size: 25px;  
+   font-variant: small-caps;  
+   margin-bottom: 30px;  
+   text-decoration:underline;  
+   margin-top:0;  
+    
+   
+ }  
+ .rev-card{  
+  width:390px;  
+  height: 300px;  
+  
+  background-color: #4A0F0F;  
+background:#3B1E1E;  
+border-radius:25px;  
+padding:20px;/* padding - space inside the border*/  
+box-shadow:0 8px 20px rgba(212, 175, 55, 0.5);  
+margin: 0;/*margin-space outside the border*/  
+border: 4.6px double #D4AF37;  
+color:#F7E6C4;  
+ }  
+ .para{  
+  color:whitesmoke;  
+  font-weight: 300px;  
+  font-style: italic;  
+  text-shadow: #4A0F0F;  
+ }  
+ .under{  
+  color: white;  
+  text-align: left;  
+  font-style: italic;  
+   
+ }  
+.visit{
+   background-color:rgb(31, 13, 13) ;
+}
+.visit h2{
+     width: 100%;  
+   text-align: center;  
+  color:gold;  
+   font-family:sans-serif;  
+   font-style: italic;  
+   font-size: 25px;  
+   font-variant: small-caps;  
+   margin-bottom: 40px;  
+   text-decoration:underline;  
+   margin-top:0;   
+}
+.visit-content{
+   display:flex;
+   justify-content: center;
+   align-items: center;
+   gap:50px;
+   padding: 20px 40px 50px;
+   flex-wrap: wrap;
+}
+.text{
+   width:500px;
+}
+.text p{
+   color:#F7E6C4;
+   text-align: left;
+   line-height:1.5;
+   padding: 0;
+   font-family:'Allura', cursive;
+   font-style: italic;
+   text-shadow:
+    1px 1px 2px rgba(212, 175, 55, 0.6);
+    
+}
+.map iframe{
+   border-radius: 20px;
+   box-shadow:0 8px 20px rgb(255, 196, 0);  
+}
+.footer{
+   background-color: rgb(55, 16, 16);
+   text-align: center;
+   padding: 25px 0;
+}
+.foot p{
+      text-align: center;
+      font-style: italic;
+      font-size: 22px;
+      color: whitesmoke;
+      margin-top: 10px;
+      margin-bottom: 20px;
+}
+.social{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap:30px;
+}
+</style>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>ARIRANG CAFE</title>
+
+</head>  
+<body>  
+    <header class="head">  
+        <div style="background-color: #261010; height:560px; width:100%; align-items:stretch;">  
+       <img src="aarirang.jpeg" height="520px" width="100%" >  
+    <nav style="text-align: center; ">  
+          
+            <a class="link" href="aboutus.html">About Us</a> | <a class="link" href="signin.html">SignIn</a> | <a class="link" href="menu.html">Menu</a> | <a class="link" href="Delivery.html">Delivery</a> | <a class="link" href="DineIn.html">Dine In</a>  
+    </nav>  
+    </div>  
+    <div style=" background-color: rgb(46, 12, 12); height:200px; margin:0; padding-bottom: 20px;">  
+        <div class="container">  
+    <div class="offer-box">  
+        <h2 style="font-family: monospace; color:rgb(245, 235, 220);">WELCOME OFFER</h2>  
+        <p style="font-style: italic; color:whitesmoke">Get 10% OFF on your first order!</p>  
+         <button class="button"><strong>Grab Now</strong></button>  
+        </div>  
+        <div class="offer-box">  
+        <h2 style="font-family: monospace; color:rgb(245, 235, 220);">GENERAL OFFER</h2>  
+        <p style="font-style: italic; color:whitesmoke">Get 5% discount with your review on Google!!</p>  
+        <button class="button"><strong>Grab Now</strong></button>  
+        </div>  
+        <div class="offer-box">  
+        <h2 style="font-family: monospace; color:rgb(245, 235, 220);">STUDENT SPECIAL</h2>  
+        <p style="font-style: italic; color:whitesmoke">Show your Student ID Card and get 15% OFF!!</p>  
+       <button class="button"><strong>Grab Now</strong></button>  
+        </div>  
+</div>  
+</div>  
+</header>  
+<main>  
+     <h2 class="heading">▸Our Popular Dishes</h2>  
+    <section class="dishes" style="height: 370px;">  
+         
+        <div class="food">  
+              
+            <img src="https://images.pexels.com/photos/13774731/pexels-photo-13774731.jpeg" height="200px" width="200px" align="left">  
+            <h4><strong>Kimchi Jiggae </strong></h4>  
+        <div class="details">  
+            <span class="price">₹600</span>  
+             <button>ADD</button><br><br>  
+        </div>  
+        </div>  
+        <div class="food">  
+                <img src="https://images.pexels.com/photos/5773960/pexels-photo-5773960.jpeg" height="250px" width="250px" align="left">  
+            <h4><strong>Bibimbap</strong></h4>  
+            <div class="details">  
+            <span class="price">₹460</span>  
+             <button>ADD</button><br><br>  
+        </div>  
+        </div>  
+        <div class="food">  
+                <img src="https://images.pexels.com/photos/20844837/pexels-photo-20844837.jpeg" height="200px" width="200px" align="left">  
+            <h4><strong>Ramyeon </strong></h4>  
+           <div class="details">  
+            <span class="price">₹320</span>  
+             <button>ADD</button><br><br>  
+        </div>  
+        </div>  
+         <div class="food">  
+                <img src="https://images.pexels.com/photos/30083616/pexels-photo-30083616.jpeg" height="200px" width="200px" align="left">  
+            <h4><strong>Seaweed Soup</strong></h4>  
+            <div class="details">  
+            <span class="price">₹330</span>  
+             <button>ADD</button><br><br>  
+        </div>  
+        </div>  
+    </section>  
+        <section class="reviews">  
+             <h2>▸Our Customer Reviews</h2>  
+           <div class="rev-card">  
+           
+           <p class="para"><strong>“The seaweed soup was warm, comforting, and full of flavor.<br> It felt like the perfect dish to start the meal. Light, healthy,<br> and authentic—I would definitely order it again.</strong></p>  
+           <br><ul class="under">  
+              <li>Food: 5/5</li>  
+               <li>Service: 5/5</li>  
+                <li>Atmosphere: 5/5</li>  
+                 <li>Authentic Korean taste</li>  
+                  <li>Healthy and satisfying</li>  
+           </ul>  
+           <br>  
+            <p style="font-style: italic; color: whitesmoke; text-align: left; font-size: large;">—Aarohi Naphade</p>  
+        </div>  
+        <div class="rev-card">  
+           <p class="para"><strong>“The bibimbap was colorful, fresh, and absolutely delicious.<br> Every ingredient blended perfectly together, and the flavors<br> were balanced in every bite. One of the best Korean dishes I've tried!”</strong></p>  
+          <br> <ul class="under ">  
+               <li>Food: 5/5</li>  
+               <li>Service: 5/5</li>  
+                <li>Atmosphere: 4/5</li>  
+                 <li>fresh Ingredients</li>  
+                  <li>Highly Recommended</li>  
+           </ul>  
+           <br>  
+           <p style="font-style: italic; color: whitesmoke; text-align: left; font-size: large;">—Darshani Thakre</p>  
+        </div>  
+         <div class="rev-card">  
+           <p class="para"><strong>“The kimchi mandu was packed with flavor and had just <br>the right amount of spice. The dumplings were soft, juicy,<br> and tasted freshly made. A must-try for anyone visiting Café Arirang!”</strong></p>  
+           <br><ul class="under ">  
+               <li>Food: 5/5</li>  
+               <li>Service: 4/5</li>  
+                <li>Atmosphere: 5/5</li>  
+                 <li>Perfect Appetizers</li>  
+                  <li>Great For Korean Food Lovers</li>  
+           </ul>  
+        <br>  
+           <p style="font-style: italic; color:whitesmoke; text-align: left; font-size : large;">—Suhani Manpiya</p>  
+        </div>  
+    </section>  
+    <section class="visit">
+    <h2>Visit Us</h2>
+    <div class="visit-content">
+      <div class="text">
+     <p>Step into the world of Korean cuisine at Arirang Cafe, where tradition meets modern taste. Every dish is prepared with care, bringing authentic Korean flavors and a memorable dining experience. Whether you're dining alone, sharing a meal with loved ones, or exploring Korean food for the first time, Arirang Cafe is ready to welcome you with warmth, comfort, and exceptional hospitality.<br><br></p><p style=" margin-top: 10px; font-family: Arial, Helvetica, sans-serif; font-style: oblique;">📍 4th Floor, Arirang Cafe, next to Lucky Family Salon, near Durga Mandir, Champasari, Babubasa, Devidanga, Siliguri, Malahar, West Bengal 734003. <br>📞 +91 8975677293<br> ✉️ info@cafearirang.com</p>
+      </div>
+      <div class="map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3140.0881221954514!2d88.41513297476729!3d26.770916966171022!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e440b9659e7bcd%3A0xf7086a22b30d247c!2sArirang%20Korean%20Restaurant!5e1!3m2!1sen!2sin!4v1782224062283!5m2!1sen!2sin" width="550" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+      </div>
+    </div>
+    </section>
+</main>
+<footer class="footer">
+   <div class="foot">
+      <p>&copy;2020 Arirang Cafe. All Rights Reserved.</p>
+   </div>
+   <div class="social">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" height="31px">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" height="32px">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png" alt="YouTube" height="29px">
+   </div>
+</footer>
+
+
+</body>  
+</html>  

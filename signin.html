@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarirang Cafe - Login & Sign Up</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#1f0d0d;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:500px;
+}
+.container{
+    display:flex;
+    gap:50px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top: 25px;
+}
+.box{
+    width:400px;
+    height:400px;
+    background:#2b1212;
+    padding:55px;
+    border-radius:15px;
+    color:white;
+    text-align:center;
+    box-shadow:0 0 15px rgba(255,215,0,0.3);
+}
+h2{
+    color:#f5c26b;
+    margin-bottom:10px;
+}
+input{
+    width:100%;
+    padding:12px;
+    margin:18px 0;
+    border:none;
+    border-radius:8px;
+}
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+    background:#f5c26b;
+    color:#1f0d0d;
+    font-weight:bold;
+    cursor:pointer;
+}
+button:hover{
+    background:#ffd700;
+}
+.logo{
+    text-align:center;
+    color:#f5c26b;
+    margin-bottom:45px;
+    margin-top: 50px;
+    padding: 20px;
+}
+.link{
+  
+    color:#f5c26b;
+}
+</style>
+</head>
+<body>
+<div>
+    <div class="logo">
+        <h1>ARIRANG CAFE</h1><br>
+        <p>Crafted with care, served with warmth.</p>
+    </div><hr>
+    <div class="container">
+        <div class="box">
+            <h2>Log In</h2>
+            <form>
+                <input type="email" placeholder="Email">
+                <input type="password" placeholder="Password">
+                <button>Log In</button>
+            </form>
+            <br>
+            <a class= "link" href="#">Forgot Password?</a>
+            <br><br>
+            <p style="color:#f5c26b;">Does Not Have An Account?</p>
+        </div>
+        <div class="box">
+            <h2>Sign Up</h2>
+            <form>
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email">
+                <input type="password" placeholder="Create Password">
+                <button>Create Account</button>
+            </form>
+        </div>
+    </div>
+</div>
+</body>
+</html>

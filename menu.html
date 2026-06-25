@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cafe Arirang Menu</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+   /* box-sizing:border-box;*/
+}
+
+body{
+    background:#1f0d0d;
+    font-family:Arial, sans-serif;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:20px;
+}
+
+
+header p{
+    color:#f5e6c8;
+    margin-top:30px;
+}
+
+.menu-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:10px;
+    margin-top: 1px;
+}
+
+.menu-card{
+    width:280px;
+    background:#3b1e1e;
+    border:3px solid #D4AF37;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(212,175,55,0.4);
+    transition:0.3s;
+}
+
+.menu-card:hover{
+    transform:translateY(-8px);
+}
+
+.menu-card img{
+    width:100%;
+    height:200px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.menu-content{
+    padding:20px;
+}
+
+.menu-content h3{
+    color:#D4AF37;
+    margin-bottom:10px;
+}
+
+.menu-content p{
+    color:#f5e6c8;
+  
+    margin-bottom:15px;
+}
+
+.price{
+    font-size:22px;
+    font-weight:bold;
+    color:#fff8dc;
+}
+
+button{
+    margin-top:15px;
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#D4AF37;
+    color:#1f0d0d;
+    font-weight:bold;
+    cursor:pointer;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button:hover{
+    background:#f5d76e;
+}
+.head h2{
+    color:#f5c26b;
+        font-family:'monospace', cursive;
+        font-style:italic;
+        text-shadow: 1px 1px 2px rgba(212, 175, 55, 0.6);
+        text-align: center;
+        margin: 0;
+        padding: 25px 0;
+        font-size: 50px;
+        text-decoration: underline;
+       
+        margin-bottom: 2px;
+}
+.search{
+ text-align:center;
+    margin-top: 25px;
+   
+}
+.search h3{
+    color:rgb(255, 235, 179);
+    font-family: cursive;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 3px;
+}
+ .form input{
+    margin-top: 20px;
+  padding:10px;
+    width:200px;
+    background-color:#ffeba1;
+    border-radius: 30px;
+    font-family:serif;
+     border: 3.6px solid rgb(86, 49, 49);
+      box-sizing: 0 8px 20px rgb(47, 13, 13) 
+ }
+ .form input::placeholder{
+    color:#1f0d0d;
+    font-weight: bold;
+ }
+ .btn{
+    border-radius: 20px;
+    width:100px;
+    text-align: center;
+    color:rgb(38, 38, 92);
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+    font-size: small;
+    font-weight:800;
+    background-color: #f5c26b;
+
+ }
+ .main h2{
+    margin-top: 20px;
+    color:#f5e6c8;
+    padding: 30px;
+ }
+
+</style>
+</head>
+
+<body>
+<div class="head">
+    <h2> Menu </h2>
+    </div>
+    <hr>
+    <section class="search">
+    <h3>🔍 Search Menu</h3>
+    <form class="form">
+        <input  type="search" placeholder="Chappagetti">
+        <button class="btn">Search</button>
+    </form>
+    </section>
+<div class="main">
+    <h2>▸Main Dishes —</h2>
+</div>
+<div class="menu-container">
+    
+
+    <div class="menu-card">
+
+        <img src="https://images.pexels.com/photos/5773960/pexels-photo-5773960.jpeg">
+        <div class="menu-content">
+            <h3>Bibimbap</h3>
+            <p>A traditional Korean rice bowl with vegetables and spicy sauce.</p>
+            <div class="price">₹460</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/31393444/pexels-photo-31393444.jpeg">
+        <div class="menu-content">
+            <h3>Ramyeon</h3>
+            <p>Hot and spicy Korean noodles topped with fresh ingredients.</p>
+            <div class="price">₹320</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="kimchi jiggae.png">
+        <div class="menu-content">
+            <h3>Kimchi Jjigae</h3>
+            <p>Classic Korean kimchi stew packed with bold flavours.</p>
+            <div class="price">₹520</div>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+
+<div class="menu-card">
+    <img src="https://images.pexels.com/photos/16121288/pexels-photo-16121288.jpeg">
+    <div class="menu-content">
+        <h3>Chappagetti</h3>
+        <p>Popular Korean black bean noodles with a rich and savory flavor.</p>
+        <div class="price">₹430</div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<div class="menu-card">
+    <img src="tteokbokki.png">
+    <div class="menu-content">
+        <h3><mark style="color:gold; background-color:#3b1e1e ;text-shadow: 1px 1px 2px rgb(255, 196, 0);">  NEW</mark>   Tteokbokki</h3>
+        <p>Spicy tteokbokki made with tteok (rice) and gochujhang for a delicious Korean favorite.</p>
+        <div class="price">₹450</div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+<div class="menu-card">
+    <img src="doenjang.png">
+    <div class="menu-content">
+        <h3>Doenjang Jjigae</h3>
+        <p> A rustic, earthy stew made with Korean fermented soybean paste, usually loaded with vegetables, potatoes, and sometimes seafood.</p>
+        <div class="price">₹550</div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+<div class="menu-card">
+    <img src="https://images.pexels.com/photos/36505955/pexels-photo-36505955.jpeg">
+    <div class="menu-content">
+        <h3>Kimchi Fried Rice</h3>
+        <p>Spicy tteokbokki mixed with ramyeon for a delicious Korean favorite.</p>
+        <div class="price">₹400</div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+<div class="menu-card">
+    <img src="sundubu.png">
+    <div class="menu-content">
+        <h3>Sundubu Jjigae</h3>
+        <p> A fiery and comforting soft tofu stew cooked in a spicy broth, often containing seafood like clams or shrimp and a raw egg cracked on top.</p>
+        <div class="price">₹480</div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+</div>
+
+<div class="main">
+    <h2>▸ Appetizers —</h2>
+</div>
+
+<div class="menu-container">
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/5241660/pexels-photo-5241660.jpeg">
+        <div class="menu-content">
+            <h3>Kimbap</h3>
+            <p>Rice and vegetables rolled in seaweed.</p>
+            <div class="price">₹310</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/35583239/pexels-photo-35583239.jpeg">
+        <div class="menu-content">
+            <h3>Kimchi Mandu</h3>
+            <p>Korean dumplings stuffed with kimchi and vegetables.</p>
+            <div class="price">₹320</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/15220882/pexels-photo-15220882.jpeg">
+        <div class="menu-content">
+            <h3>Pork Mandu 🔥 B1G1</h3>
+            <p>Juicy Korean dumplings filled with seasoned pork.</p>
+            <div class="price">₹350</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+<div class="menu-card">
+        <img src="seaweed.png">
+        <div class="menu-content">
+            <h3>Seaweed Soup</h3>
+            <p>Warm and comforting traditional Korean soup.</p>
+            <div class="price">₹370</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<div class="main">
+    <h2>▸ Sides —</h2>
+</div>
+
+<div class="menu-container">
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/6823261/pexels-photo-6823261.jpeg">
+        <div class="menu-content">
+            <h3>Kimchi</h3>
+            <p>Traditional fermented Korean cabbage.</p>
+            <div class="price">₹120</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/8952660/pexels-photo-8952660.jpeg">
+        <div class="menu-content">
+            <h3>Pickled Radish</h3>
+            <p>Sweet and tangy Korean pickled radish.</p>
+            <div class="price">₹90</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/35833815/pexels-photo-35833815.jpeg">
+        <div class="menu-content">
+            <h3>Steamed Egg</h3>
+            <p>Soft and fluffy Korean-style steamed egg.</p>
+            <div class="price">₹150</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card">
+        <img src="pickled garlic.png">
+        <div class="menu-content">
+            <h3>Pickled Garlic</h3>
+            <p>Spicy and Tangy Korean pickled garlic.</p>
+            <div class="price">₹90</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+</div>
+
+<div class="main">
+    <h2>▸ Desserts —</h2>
+</div>
+
+<div class="menu-container">
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/31051765/pexels-photo-31051765.jpeg">
+        <div class="menu-content">
+            <h3>Tteok (Rice Cake)</h3>
+            <p>Traditional Korean rice cakes with chewy texture.</p>
+            <div class="price">₹250</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/37279441/pexels-photo-37279441.jpeg">
+        <div class="menu-content">
+            <h3>Watermelon Bingsu</h3>
+            <p>Shaved ice dessert made with fresh watermelon pury.</p>
+            <div class="price">₹190</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="dalgona.png">
+        <div class="menu-content">
+            <h3>Dalgona Candy</h3>
+            <p>A nostalgic, honeycomb-like candy made by melting sugar and adding a pinch of baking soda, famously featured in Squid Game.</p>
+            <div class="price">₹110</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+      <div class="menu-card">
+        <img src="hwachae.png">
+        <div class="menu-content">
+            <h3>Hwachae</h3>
+            <p>A refreshing, traditional fruit punch made by soaking seasonal fruits (like watermelon) in sprite and strawberry milk.</p>
+            <div class="price">₹180</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+</div>
+
+<div class="main">
+    <h2>▸ Beverages —</h2>
+</div>
+
+<div class="menu-container">
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/25627035/pexels-photo-25627035.jpeg">
+        <div class="menu-content">
+            <h3>Dalgona Coffee</h3>
+            <p>A frothy beverage made by whipping equal parts instant coffee, sugar, and hot water until it becomes creamy, then spooning it over chilled milk.</p>
+            <div class="price">₹260</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="banana.jpeg">
+        <div class="menu-content">
+            <h3>Banana Milk Coffee</h3>
+            <p>Sweet citrus tea made from Korean yuja fruit.</p>
+            <div class="price">₹290</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/36995592/pexels-photo-36995592.jpeg">
+        <div class="menu-content">
+            <h3>Ginseng Tea</h3>
+            <p>Traditional Korean herbal tea with ginseng.</p>
+            <div class="price">₹290</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.pexels.com/photos/6680480/pexels-photo-6680480.jpeg">
+        <div class="menu-content">
+            <h3>Ah Ah </h3>
+            <p>Refreshing iced Americano loved in Korea.</p>
+            <div class="price">₹200</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarirang Cafe - Login & Sign Up</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#1f0d0d;
+    height:100vh;
+}
+.container{
+    display:flex;
+    gap:60px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top: 55px;
+}
+.box{
+    width:430px;
+    height:470px;
+    background:#2b1212;
+    padding:40px;
+    border-radius:15px;
+    color:white;
+    text-align:center;
+    box-shadow:0 0 15px rgba(255,215,0,0.3);
+}
+h2{
+    color:#f5c26b;
+    margin-bottom:10px;
+}
+input{
+    width:100%;
+    padding:12px;
+    margin:18px 0;
+    border:none;
+    border-radius:8px;
+}
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+    background:#f5c26b;
+    color:#1f0d0d;
+    font-weight:bold;
+    cursor:pointer;
+}
+button:hover{
+    background:#ffd700;
+}
+.logo{
+    text-align:center;
+    color:#f5c26b;
+    margin-bottom:35px;
+    margin-top: 50px;
+  
+}
+.link{
+  
+    color:#f5c26b;
+}
+</style>
+</head>
+<body>
+<div>
+    <div class="logo">
+        <h1>ARIRANG CAFE</h1><br>
+        <p>Crafted with care, served with warmth.</p>
+    </div><hr>
+    <div class="container">
+        <div class="box">
+            <h2>Dine In</h2>
+            <form>
+                <input type="text" placeholder="Enter Your Name">
+                <input type="tel" placeholder="Your Phone No.">
+                <input type="datetime" placeholder="Enter Time">
+                <input type="date" placeholder="Enter Date">
+                <button>Submit</button>
+            </form>
+        </div>
+    </div>
+</div>
+</body>
+</html>
